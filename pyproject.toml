@@ -1,0 +1,25 @@
+[project]
+name = "fourier-guess-the-song"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "salina-nakarmi", email = "salina123karmi@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "gradio>=6.32.0",
+    "librosa>=0.11.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "scipy>=1.17.1",
+    "setuptools>=84.2.1",
+    "soundfile>=0.14.0",
+]
+
+[project.scripts]
+fourier-guess-the-song = "fourier_guess_the_song:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
