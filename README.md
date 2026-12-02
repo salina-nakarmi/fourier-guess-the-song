@@ -4,10 +4,11 @@ emoji: 🎵
 colorFrom: blue
 colorTo: purple
 sdk: gradio
-sdk_version: 4.44.1
+sdk_version: 6.32.0
 python_version: 3.11
 app_file: fourier_game.py
 ---
+
 
 # Fourier Sound Lab
 
