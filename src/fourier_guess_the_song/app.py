@@ -4,6 +4,7 @@ import gradio as gr
 import librosa
 import matplotlib.pyplot as plt
 import numpy as np
+import os
 
 SAMPLE_RATE = 22_050
 MAX_AUDIO_SECONDS = 180
