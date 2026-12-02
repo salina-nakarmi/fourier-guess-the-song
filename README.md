@@ -11,9 +11,9 @@ app_file: fourier_game.py
 
 # Fourier Sound Lab
 
-[![Live Demo on Hugging Face Spaces](https://shields.io)](https://huggingface.co)
+[![Live Demo on Hugging Face Spaces](https://shields.io)](https://huggingface.co/spaces/starqk/fourier-guess-the-song)
 
-**Try it live in your browser:** [https://huggingface.co](https://huggingface.co)
+**Try it live in your browser:** [https://huggingface.co/spaces/starqk/fourier-guess-the-song](https://huggingface.co/spaces/starqk/fourier-guess-the-song)
 
 An interactive audio project exploring how frequency components shape the sounds we hear. Upload a song or choose a bundled sample, remove part of its frequency spectrum, and visually compare the original and filtered audio.
 
