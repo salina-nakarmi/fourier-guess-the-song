@@ -1,4 +1,4 @@
----
+****---
 title: Fourier Sound Lab
 emoji: 🎵
 colorFrom: blue
@@ -11,7 +11,9 @@ app_file: fourier_game.py
 
 # Fourier Sound Lab
 
-[![Live Demo on Hugging Face Spaces]([https://shields.io](https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Spaces-FFD21E?logo=huggingface&logoColor=000))](https://huggingface.co/spaces/starqk/fourier-guess-the-song)
+<a target="_blank" href="https://huggingface.co/spaces/starqk/fourier-guess-the-song">
+  <img src="https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Spaces-FFD21E?logo=huggingface&logoColor=000" alt="Open in Huggingface Space"/>
+</a>
 
 **Try it live in your browser:** [https://huggingface.co/spaces/starqk/fourier-guess-the-song](https://huggingface.co/spaces/starqk/fourier-guess-the-song)
 
