@@ -205,4 +205,5 @@ def build_app() -> gr.Blocks:
 
 
 def main() -> None:
-    build_app().launch(server_name="127.0.0.1", server_port=7860, share=False)
+    server_name = "0.0.0.0" if os.getenv("SPACE_ID") else "127.0.0.1"
+    build_app().launch(server_name=server_name, server_port=7860, share=False)
